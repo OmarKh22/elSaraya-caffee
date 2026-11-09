@@ -1,8 +1,17 @@
 /**
- * بيانات أولية واقعية لبن السرايا
- * تشغيل: bun prisma/seed.ts
+ * بيانات أولية واقعية لبن السرايا (بيانات تجريبية فقط)
+ * تشغيل: npx prisma db seed
+ *
+ * ⚠️ تحذير: السكربت يمسح كل البيانات الموجودة في الجداول قبل التهيئة.
+ *   - لا تشغّله أبداً على قاعدة بيانات تحتوي بيانات حقيقية.
+ *   - عند وجود بيانات، يطلب تأكيداً صريحاً بكتابة CONFIRM-SEED.
+ *   - للتشغيل غير التفاعلي (CI/أتمتة) على قاعدة فارغة: SEED_FORCE=1
+ *   - كلمة مرور حسابات الدمو: «سرايا2026» — لأغراض العرض فقط،
+ *     ويجب تغييرها قبل الإنتاج.
  */
 import { PrismaClient } from "@prisma/client";
+import { createInterface } from "node:readline/promises";
+import { stdin, stdout } from "process";
 import { hashPassword } from "../src/lib/auth-hash";
 import { products as staticProducts } from "../src/data/products";
 import { demoReviews } from "../src/data/reviews";
@@ -52,10 +61,50 @@ const skuPrefix: Record<string, string> = {
   turkish: "TRK", mawagoj: "MWJ", plain: "SDA", arabic: "ARB", espresso: "ESP", accessories: "ACC",
 };
 
+/** فحص: هل تحتوي قاعدة البيانات على أي سجلات؟ */
+async function databaseHasData(): Promise<boolean> {
+  const [admins, categories, customers, orders, products] = await Promise.all([
+    db.adminUser.count(), db.category.count(), db.customer.count(), db.order.count(), db.product.count(),
+  ]);
+  return (admins + categories + customers + orders + products) > 0;
+}
+
+/**
+ * بوابة الأمان: التهيئة تمسح كل البيانات الموجودة.
+ * - قاعدة فارغة: نفّذ مباشرة.
+ * - قاعدة فيها بيانات + SEED_FORCE=1: نفّذ مع تحذير (لأتمتة الدمو عمداً).
+ * - قاعدة فيها بيانات + جلسة تفاعلية: اطلب تأكيداً صريحاً (CONFIRM-SEED).
+ * - قاعدة فيها بيانات + جلسة غير تفاعلية: أوقف التنفيذ فوراً.
+ */
+async function authorizeDestructiveCleanup(): Promise<boolean> {
+  if (!(await databaseHasData())) return true;
+
+  if (process.env.SEED_FORCE === "1") {
+    console.warn("⚠ SEED_FORCE=1 — سيتم مسح البيانات الموجودة بدون تأكيد تفاعلي!");
+    return true;
+  }
+
+  if (!stdin.isTTY) {
+    console.error("⛔ تحتوي قاعدة البيانات على سجلات — التهيئة التلقائية أُلغيت (وليست جلسة تفاعلية).\n  للتأكيد اليدوي شغّل الأمر تفاعلياً، أو استخدم SEED_FORCE=1 عمداً.");
+    return false;
+  }
+
+  const rl = createInterface({ input: stdin, output: stdout });
+  console.warn("⚠️ قاعدة البيانات تحتوي بيانات موجودة — سيتم مسحها بالكامل!");
+  const answer = (await rl.question("  لكتابة التأكيد اكتب CONFIRM-SEED تماماً (أي شيء آخر للإلغاء): ")).trim();
+  rl.close();
+  if (answer !== "CONFIRM-SEED") {
+    console.log("✋ تم الإلغاء — لم تُمسح أي بيانات.");
+    return false;
+  }
+  return true;
+}
+
 async function main() {
   console.log("🌱 بدء تهيئة بيانات بن السرايا...");
 
-  // ===== تنظيف =====
+  // ===== بوابة الأمان ثم التنظيف =====
+  if (!(await authorizeDestructiveCleanup())) return;
   await db.$transaction([
     db.notification.deleteMany(), db.stockMovement.deleteMany(), db.orderEvent.deleteMany(),
     db.orderItem.deleteMany(), db.order.deleteMany(), db.session.deleteMany(),
@@ -74,6 +123,7 @@ async function main() {
     ],
   });
   console.log("✓ مستخدمو لوحة التحكم (owner / manager / orders / stock)");
+  console.warn("⚠️ كلمة مرور حسابات الدمو: «سرايا2026» — بيانات تجريبية فقط. غيّرها قبل الاستخدام الإنتاجي.");
 
   // ===== الأقسام =====
   const categories = [
