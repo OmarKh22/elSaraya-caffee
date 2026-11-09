@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "arabic coffee cups ornate gold set",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/124d8447b06a.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/75cd2d88e31d.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1001px",
+      "original_height": "1600px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ffba98b7858f.jpeg",
+      "caption": "",
+      "source": "mzadqatar.com",
+      "original_width": "1000px",
+      "original_height": "909px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/74dd9690f724.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1500px",
+      "original_height": "1101px"
+    }
+  ]
+}

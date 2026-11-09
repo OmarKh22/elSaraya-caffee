@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "traditional middle eastern coffee house interior",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/365e9519026e.jpg",
+      "caption": "",
+      "source": "Bacha Coffee",
+      "original_width": "1438px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6e930435425e.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "1189px",
+      "original_height": "730px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2ed0e8c1e833.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1500px",
+      "original_height": "1225px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/29835670d204.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "736px",
+      "original_height": "1292px"
+    }
+  ]
+}

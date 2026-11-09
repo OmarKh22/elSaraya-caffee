@@ -1,0 +1,188 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ===================== لوحة التحكم =====================
+
+model AdminUser {
+  id           String    @id @default(cuid())
+  username     String    @unique
+  name         String
+  passwordHash String
+  role         String // owner | manager | orders | inventory
+  createdAt    DateTime  @default(now())
+  sessions     Session[]
+}
+
+model Session {
+  id        String    @id @default(cuid())
+  token     String    @unique
+  userId    String
+  user      AdminUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime  @default(now())
+}
+
+// ===================== الكتالوج =====================
+
+model Category {
+  id       String    @id
+  name     String
+  tagline  String
+  image    String
+  products Product[]
+}
+
+model Product {
+  id               String          @id @default(cuid())
+  slug             String          @unique
+  name             String
+  shortDescription String
+  description      String
+  categoryId       String
+  category         Category        @relation(fields: [categoryId], references: [id])
+  basePrice        Int
+  oldPrice         Int?
+  weight500        Int? // سعر ٥٠٠ جم — تجاوز اختياري للمعادلة
+  weight1000       Int? // سعر الكيلو — تجاوز اختياري
+  cost             Int             @default(0)
+  image            String
+  gallery          String @default("[]") // JSON
+  rating           Float           @default(4.5)
+  reviewsCount     Int             @default(0)
+  popularity       Int             @default(50)
+  bestSeller       Boolean         @default(false)
+  isNew            Boolean         @default(false)
+  type             String          @default("coffee") // coffee | accessory
+  roastLevel       String?
+  notes            String @default("[]") // JSON
+  sku              String          @unique
+  quantity         Int             @default(0)
+  minStock         Int             @default(5)
+  status           String          @default("draft") // draft | published
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+  orderItems       OrderItem[]
+  stockMovements   StockMovement[]
+}
+
+// ===================== العملاء والطلبات =====================
+
+model Customer {
+  id          String   @id @default(cuid())
+  name        String
+  phone       String   @unique
+  email       String?
+  governorate String
+  area        String?
+  address     String?
+  notes       String?
+  createdAt   DateTime @default(now())
+  orders      Order[]
+}
+
+model Order {
+  id            String        @id
+  customerId    String
+  customer      Customer      @relation(fields: [customerId], references: [id])
+  fullName      String
+  phone         String
+  governorate   String
+  area          String
+  address       String
+  notes         String?
+  internalNotes String?
+  subtotal      Int
+  discount      Int           @default(0)
+  promoCode     String?
+  deliveryFee   Int
+  total         Int
+  costTotal     Int           @default(0)
+  paymentMethod String // cod | online-demo
+  paymentStatus String        @default("pending") // pending | paid | refunded
+  status        String        @default("new") // new | review | confirmed | preparing | ready | shipped | delivered | cancelled | returned
+  stockApplied  Boolean       @default(false)
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  items         OrderItem[]
+  events        OrderEvent[]
+}
+
+model OrderItem {
+  id          String   @id @default(cuid())
+  orderId     String
+  order       Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId   String?
+  product     Product? @relation(fields: [productId], references: [id])
+  name        String
+  weightLabel String?
+  grindLabel  String?
+  unitPrice   Int
+  qty         Int
+  lineTotal   Int
+  cost        Int      @default(0)
+}
+
+model OrderEvent {
+  id        String   @id @default(cuid())
+  orderId   String
+  order     Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  status    String
+  note      String?
+  createdAt DateTime @default(now())
+}
+
+// ===================== المخزون =====================
+
+model StockMovement {
+  id        String   @id @default(cuid())
+  productId String
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  type      String // in | out | adjust | order-deduct | cancel-restore | return-restore
+  quantity  Int // موجب للإضافة وسالب للخصم
+  reason    String
+  orderId   String?
+  createdBy String?
+  createdAt DateTime @default(now())
+}
+
+// ===================== العروض =====================
+
+model Promotion {
+  id            String   @id @default(cuid())
+  code          String   @unique
+  type          String // percent | fixed
+  value         Int
+  minOrderValue Int      @default(0)
+  maxDiscount   Int?
+  startsAt      DateTime
+  expiresAt     DateTime
+  usageLimit    Int?
+  usedCount     Int      @default(0)
+  active        Boolean  @default(true)
+  categoryId    String?
+  productId     String?
+  createdAt     DateTime @default(now())
+}
+
+// ===================== الإشعارات والإعدادات =====================
+
+model Notification {
+  id        String   @id @default(cuid())
+  type      String // order | stock | payment | alert
+  title     String
+  body      String
+  read      Boolean  @default(false)
+  link      String?
+  createdAt DateTime @default(now())
+}
+
+model Setting {
+  key   String @id
+  value String // JSON
+}

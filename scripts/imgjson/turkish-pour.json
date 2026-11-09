@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "turkish coffee being poured from copper cezve with foam",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ec83036b0766.webp",
+      "caption": "",
+      "source": "Copper Mart",
+      "original_width": "1024px",
+      "original_height": "1020px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3d73230cad5c.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "894px",
+      "original_height": "894px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/075a7029f0d6.jpeg",
+      "caption": "",
+      "source": "Pexels",
+      "original_width": "3139px",
+      "original_height": "5578px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ceb279e7e667.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "894px",
+      "original_height": "894px"
+    }
+  ]
+}

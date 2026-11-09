@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "hands holding arabic coffee cups",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f4eb83b7ec6e.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "1086px",
+      "original_height": "1448px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5df69d49b188.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1125px",
+      "original_height": "1600px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/49892bb73e4a.jpeg",
+      "caption": "",
+      "source": "Pexels",
+      "original_width": "3024px",
+      "original_height": "4032px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/53f05108c16a.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "2250px",
+      "original_height": "3000px"
+    }
+  ]
+}

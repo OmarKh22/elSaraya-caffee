@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "dark roasted coffee beans close up glossy premium",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/474134326e03.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1280px",
+      "original_height": "1690px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0b05c073dd4a.jpg",
+      "caption": "",
+      "source": "Tasting Table",
+      "original_width": "1600px",
+      "original_height": "898px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f32c99339dfa.jpg",
+      "caption": "",
+      "source": "Gigawatt Coffee Roasters",
+      "original_width": "2000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cbbcfa8beeb5.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1500px",
+      "original_height": "1320px"
+    }
+  ]
+}

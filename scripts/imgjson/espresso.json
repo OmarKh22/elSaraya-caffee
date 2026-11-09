@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "espresso shot pouring espresso machine dark",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/16daae37d338.jpg",
+      "caption": "",
+      "source": "Blackout Coffee Co",
+      "original_width": "1774px",
+      "original_height": "887px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7e8787afc810.jpg",
+      "caption": "",
+      "source": "Skills Training College",
+      "original_width": "2560px",
+      "original_height": "1707px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4322658ded3a.jpg",
+      "caption": "",
+      "source": "Meraki",
+      "original_width": "1400px",
+      "original_height": "933px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/47a4fc92dd1d.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1500px",
+      "original_height": "1102px"
+    }
+  ]
+}

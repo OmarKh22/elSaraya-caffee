@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "coffee beans burlap sack rustic",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/049e055c45ee.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "1632px",
+      "original_height": "1224px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bfb55a93c1f6.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8925ce5cc5ac.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "1017px",
+      "original_height": "1662px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2ae7c50a74ae.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1500px",
+      "original_height": "1100px"
+    }
+  ]
+}

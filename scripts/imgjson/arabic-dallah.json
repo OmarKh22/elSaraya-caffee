@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "query": "arabic coffee dallah pot golden",
+  "count": 3,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f4e7e1968d65.png",
+      "caption": "",
+      "source": "Al Athar Arts",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2b9e91a57a4f.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "1254px",
+      "original_height": "1254px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7809dc7bcde4.png",
+      "caption": "",
+      "source": "Alibaba.com",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "manual coffee grinder vintage brass",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/93c7e6cc15f0.jpg",
+      "caption": "",
+      "source": "eBay",
+      "original_width": "900px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/79615f24a9a0.jpg",
+      "caption": "",
+      "source": "eBay",
+      "original_width": "900px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/203d3d1dffd0.jpg",
+      "caption": "",
+      "source": "Bazaar Anatolia",
+      "original_width": "1678px",
+      "original_height": "1324px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ed631439a3a3.jpeg",
+      "caption": "",
+      "source": "Walmart",
+      "original_width": "2000px",
+      "original_height": "2000px"
+    }
+  ]
+}

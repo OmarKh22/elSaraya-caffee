@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "coffee roaster machine roasted beans",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5435950f90b9.jpg",
+      "caption": "",
+      "source": "Colombia Coffee Roasters",
+      "original_width": "1600px",
+      "original_height": "1068px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a0554a02d68f.jpg",
+      "caption": "",
+      "source": "Hayman Coffee",
+      "original_width": "1400px",
+      "original_height": "1400px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/19514ca27f79.jpg",
+      "caption": "",
+      "source": "eBay",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c2759c902c68.jpg",
+      "caption": "",
+      "source": "Alibaba.com",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    }
+  ]
+}

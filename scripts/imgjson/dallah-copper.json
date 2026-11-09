@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "copper dallah traditional arabian coffee pot",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2cd89ada1c0d.jpg",
+      "caption": "",
+      "source": "1stDibs",
+      "original_width": "768px",
+      "original_height": "1152px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/529d7f2b7ebf.jpeg",
+      "caption": "",
+      "source": "Alibaba.com",
+      "original_width": "1261px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/edc10f568727.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "736px",
+      "original_height": "1129px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b9a59f7b3916.jpg",
+      "caption": "",
+      "source": "alsanidi.com.sa",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "light roast coffee beans close up warm",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0094c1b55008.jpg",
+      "caption": "",
+      "source": "Kauai Coffee",
+      "original_width": "1260px",
+      "original_height": "780px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3fedbac13a74.jpg",
+      "caption": "",
+      "source": "Epicurious",
+      "original_width": "2560px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a8228bfed922.jpeg",
+      "caption": "",
+      "source": "Reddit",
+      "original_width": "2160px",
+      "original_height": "3840px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3dc34983447c.png",
+      "caption": "",
+      "source": "Blackout Coffee Co",
+      "original_width": "1536px",
+      "original_height": "1024px"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "ornate turkish coffee cup with beans dark background",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6daf9bc15ae9.jpg",
+      "caption": "",
+      "source": "eBay",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fa55ca6f2f4b.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1500px",
+      "original_height": "1101px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ec1ee0fdf504.jpg",
+      "caption": "",
+      "source": "eBay",
+      "original_width": "1600px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/eaf1bbab9495.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "828px",
+      "original_height": "1097px"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  /* ===== بن السرايا brand palette ===== */
+  --color-brand-royal: #29377f;
+  --color-brand-royal-deep: #1e2a68;
+  --color-brand-gold: #c5a04a;
+  --color-brand-gold-light: #e3c884;
+  --color-brand-darkgold: #98752f;
+  --color-brand-midnight: #171f50;
+  --color-brand-midnight-deep: #101538;
+  --color-brand-ivory: #f5f0e5;
+  --color-brand-softwhite: #fffdf8;
+
+  /* shadcn tokens mapped to brand */
+  --color-background: var(--brand-softwhite);
+  --color-foreground: var(--brand-midnight);
+  --color-card: var(--brand-softwhite);
+  --color-card-foreground: var(--brand-midnight);
+  --color-popover: var(--brand-softwhite);
+  --color-popover-foreground: var(--brand-midnight);
+  --color-primary: var(--brand-royal);
+  --color-primary-foreground: var(--brand-softwhite);
+  --color-secondary: var(--brand-ivory);
+  --color-secondary-foreground: var(--brand-royal);
+  --color-muted: #ece5d4;
+  --color-muted-foreground: #6b6a75;
+  --color-accent: var(--brand-gold);
+  --color-accent-foreground: var(--brand-midnight);
+  --color-destructive: #b3413b;
+  --color-destructive-foreground: #fffdf8;
+  --color-border: rgb(41 55 127 / 0.14);
+  --color-input: rgb(41 55 127 / 0.2);
+  --color-ring: var(--brand-gold);
+
+  /* fonts */
+  --font-body: var(--font-cairo), "Segoe UI", system-ui, sans-serif;
+  --font-display: var(--font-amiri), var(--font-cairo), serif;
+
+  /* shadows */
+  --shadow-luxe: 0 18px 50px -18px rgb(23 31 80 / 0.35);
+  --shadow-gold: 0 10px 34px -10px rgb(197 160 74 / 0.55);
+
+  /* animations */
+  --animate-float-slow: float-slow 7s ease-in-out infinite;
+  --animate-shimmer: shimmer 5s linear infinite;
+  --animate-steam: steam 4s ease-in-out infinite;
+  --animate-scroll-hint: scroll-hint 2.2s ease-in-out infinite;
+  --animate-spin-slower: spin 22s linear infinite;
+  --animate-pulse-soft: pulse-soft 3.4s ease-in-out infinite;
+}
+
+:root {
+  --radius: 0.75rem;
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+@keyframes shimmer {
+  0% { background-position: 200% center; }
+  100% { background-position: -200% center; }
+}
+@keyframes steam {
+  0% { transform: translateY(0) scaleX(1); opacity: 0; }
+  25% { opacity: 0.55; }
+  75% { opacity: 0.25; }
+  100% { transform: translateY(-46px) scaleX(1.6); opacity: 0; }
+}
+@keyframes scroll-hint {
+  0% { transform: translateY(0); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(16px); opacity: 0; }
+}
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: #c5a04a;
+    color: #171f50;
+  }
+  /* numbers & phone fields stay LTR inside RTL layout */
+  .num {
+    direction: ltr;
+    unicode-bidi: embed;
+    display: inline-block;
+  }
+}
+
+/* ============ brand utilities ============ */
+
+/* Gold shimmering headline text */
+.text-gold-shimmer {
+  background: linear-gradient(
+    100deg,
+    #98752f 0%,
+    #c5a04a 22%,
+    #f3e2ac 50%,
+    #c5a04a 78%,
+    #98752f 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 6s linear infinite;
+}
+
+/* Soft radial gold glow */
+.gold-glow {
+  box-shadow:
+    0 0 0 1px rgb(197 160 74 / 0.35),
+    0 10px 40px -8px rgb(197 160 74 / 0.45);
+}
+
+/* Subtle arabesque lattice — gold on midnight */
+.pattern-arabesque-dark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C5A04A' stroke-width='1'%3E%3Cpath d='M48 6 L58 38 L90 48 L58 58 L48 90 L38 58 L6 48 L38 38 Z'/%3E%3Ccircle cx='48' cy='48' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 96px 96px;
+}
+
+/* Arabesque lattice — royal on ivory (light sections) */
+.pattern-arabesque-light {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%2329377F' stroke-width='1'%3E%3Cpath d='M48 6 L58 38 L90 48 L58 58 L48 90 L38 58 L6 48 L38 38 Z'/%3E%3Ccircle cx='48' cy='48' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 96px 96px;
+}
+
+/* Hairline gold frame with corner accents */
+.gold-frame {
+  position: relative;
+}
+.gold-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgb(197 160 74 / 0.4);
+  border-radius: inherit;
+  pointer-events: none;
+}
+.gold-frame-corners::before {
+  mask:
+    linear-gradient(#000 0 0) top left / 34% 34% no-repeat,
+    linear-gradient(#000 0 0) top right / 34% 34% no-repeat,
+    linear-gradient(#000 0 0) bottom left / 34% 34% no-repeat,
+    linear-gradient(#000 0 0) bottom right / 34% 34% no-repeat;
+}
+
+/* Elegant thin scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #101538;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#98752f, #c5a04a);
+  border-radius: 8px;
+  border: 2px solid #101538;
+}
+
+/* Hide horizontal overflow flashes during route transitions */
+.route-fade {
+  will-change: opacity, transform;
+}
+
+/* Input focus brand style */
+.input-luxe:focus-visible {
+  outline: none;
+  border-color: #c5a04a;
+  box-shadow: 0 0 0 3px rgb(197 160 74 / 0.25);
+}
+
+/* Steam wisps for the fallback hero */
+.steam-wisp {
+  width: 10px;
+  height: 52px;
+  border-radius: 999px;
+  filter: blur(7px);
+  background: linear-gradient(to top, rgb(245 240 229 / 0.55), transparent);
+  animation: steam 4s ease-in-out infinite;
+}
+
+/* ===== الطباعة: فواتير وتقارير لوحة التحكم ===== */
+@media print {
+  body {
+    background: #fff !important;
+  }
+  aside,
+  header,
+  .print\:hidden {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+  }
+  .print-area {
+    color: #171f50;
+  }
+  .print-area section,
+  .print-area > div {
+    box-shadow: none !important;
+    border-color: #d8d2c0 !important;
+    break-inside: avoid;
+  }
+}

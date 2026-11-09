@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "copper cezve turkish coffee steam moody",
+  "count": 4,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2fd26197d54c.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "1254px",
+      "original_height": "1254px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/42478e02ffcc.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "894px",
+      "original_height": "894px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/905f23319366.jpeg",
+      "caption": "",
+      "source": "Chasing the Donkey",
+      "original_width": "800px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c22d7e76a875.jpeg",
+      "caption": "",
+      "source": "Pexels",
+      "original_width": "3669px",
+      "original_height": "5500px"
+    }
+  ]
+}
