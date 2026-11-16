@@ -64,7 +64,7 @@ export function Logo({
             بن السرايا
           </span>
           <span className="text-[10px] font-medium tracking-[0.22em] text-brand-gold/90 sm:text-[11px]">
-            قهوة تُحكي حكايات
+            من المزرعة للفنجان
           </span>
         </span>
       )}

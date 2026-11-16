@@ -54,7 +54,7 @@ function BrandSplash() {
                 بن السرايا
               </span>
               <span className="text-xs font-medium tracking-[0.35em] text-brand-gold/80">
-                قهوة تُحكي حكايات
+                من المزرعة للفنجان
               </span>
             </div>
             <div className="flex gap-2.5 pt-1">

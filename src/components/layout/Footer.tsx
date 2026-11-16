@@ -109,7 +109,10 @@ export function Footer() {
                 <span>
                   للطلبات والاستفسارات:
                   <span className="num block text-base font-semibold text-brand-ivory" dir="ltr">
-                    0100 000 0000
+                    010 1078 8473
+                  </span>
+                  <span className="num block text-base font-semibold text-brand-ivory" dir="ltr">
+                    045 3334 010
                   </span>
                 </span>
               </li>
@@ -121,7 +124,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-brand-gold" strokeWidth={1.7} />
-                <span>القاهرة، مصر — يُحدَّث العنوان قريباً</span>
+                <span> مصر — البحيرة — دمنهور — شارع الامام الشافعي متفرع من شارع الراهبات وشارع الحناوي</span>
               </li>
               <li className="flex items-start gap-3">
                 <Clock className="mt-0.5 size-4 shrink-0 text-brand-gold" strokeWidth={1.7} />
