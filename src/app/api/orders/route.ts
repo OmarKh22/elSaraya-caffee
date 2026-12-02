@@ -1,6 +1,7 @@
 import type { NextRequest } from "next/server";
 import { db } from "@/lib/db";
 import { ok, fail } from "@/lib/api-helpers";
+import { sendWhatsAppOrderNotification } from "@/lib/whatsapp";
 
 /**
  * إنشاء طلب جديد من الموقع — نقطة نهاية عامة.
@@ -190,6 +191,9 @@ export async function POST(req: NextRequest) {
       link: `#/admin/orders/${order.id}`,
     },
   });
+
+  // إشعار واتساب للصاحب — بعد نجاح الحفظ الكامل، وفشله لا يفشل الطلب
+  await sendWhatsAppOrderNotification(order.id);
 
   return ok({
     id: order.id,

@@ -108,6 +108,7 @@ model Order {
   paymentStatus String        @default("pending") // pending | paid | refunded
   status        String        @default("new") // new | review | confirmed | preparing | ready | shipped | delivered | cancelled | returned
   stockApplied  Boolean       @default(false)
+  whatsappNotified Boolean     @default(false) // هل أُرسل إشعار واتساب لهذا الطلب؟ (منع التكرار)
   createdAt     DateTime      @default(now())
   updatedAt     DateTime      @updatedAt
   items         OrderItem[]
